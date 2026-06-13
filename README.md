@@ -34,7 +34,7 @@ pip install pyyaml
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/youruser/vmware-ssh-manager
+git clone https://github.com/melekbadreddine/vmware-ssh-manager
 cd vmware-ssh-manager
 ```
 
